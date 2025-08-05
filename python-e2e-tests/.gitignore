@@ -1,0 +1,23 @@
+# Test reports (これらは毎回生成されるので除外)
+reports/
+test-results/
+*.html
+
+# Screenshots (失敗時に生成される)
+screenshots/
+*.png
+*.jpg
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment (Docker使用のため不要)
+venv/
+
+# Logs
+*.log
+geckodriver.log
+
+# Temporary files
+.pytest_cache/

@@ -1,0 +1,16 @@
+{
+  "name": "counter-app",
+  "version": "1.0.0",
+  "description": "シンプルなカウンターWebアプリケーション",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": ["counter", "webapp", "javascript"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
